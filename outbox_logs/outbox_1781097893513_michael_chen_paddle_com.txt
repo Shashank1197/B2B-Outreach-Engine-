@@ -1,0 +1,15 @@
+FROM: "Pipeline Agent" <outreach@example.com>
+TO: "Michael Chen" <michael.chen@paddle.com>
+SUBJECT: Quick question regarding Paddle's outreach workflow
+
+Hi Michael,
+
+I was looking at Paddle's expansion and noticed you head up Chief Marketing Officer there.
+
+We've been helping companies similar to Paddle streamline their customer acquisition. Given your focus, I wanted to check: does your team currently automate the hand-off between lookalike company mapping and personalized email dispatch?
+
+If this is something you are exploring, would you have 10 minutes next Tuesday at 2 PM for a brief call?
+
+Best regards,
+
+Pipeline Agent

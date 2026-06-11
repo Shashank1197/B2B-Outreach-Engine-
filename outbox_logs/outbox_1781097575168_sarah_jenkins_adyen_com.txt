@@ -1,0 +1,15 @@
+FROM: "Pipeline Agent" <outreach@example.com>
+TO: "Sarah Jenkins" <sarah.jenkins@adyen.com>
+SUBJECT: Quick question regarding Adyen's outreach workflow
+
+Hi Sarah,
+
+I was looking at Adyen's expansion and noticed you head up VP of Business Development there.
+
+We've been helping companies similar to Adyen streamline their customer acquisition. Given your focus, I wanted to check: does your team currently automate the hand-off between lookalike company mapping and personalized email dispatch?
+
+If this is something you are exploring, would you have 10 minutes next Tuesday at 2 PM for a brief call?
+
+Best regards,
+
+Pipeline Agent

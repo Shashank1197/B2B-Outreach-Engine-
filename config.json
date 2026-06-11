@@ -1,0 +1,18 @@
+{
+  "targetSeniorities": [
+    "C-Level",
+    "VP",
+    "Founder",
+    "Director"
+  ],
+  "targetDepartments": [
+    "Sales",
+    "Marketing",
+    "Product",
+    "Engineering"
+  ],
+  "emailTemplate": {
+    "subject": "Quick question regarding {company}'s outreach workflow",
+    "body": "Hi {firstName},\n\nI was looking at {company}'s expansion and noticed you head up {title} there.\n\nWe've been helping companies similar to {company} streamline their customer acquisition. Given your focus, I wanted to check: does your team currently automate the hand-off between lookalike company mapping and personalized email dispatch?\n\nIf this is something you are exploring, would you have 10 minutes next Tuesday at 2 PM for a brief call?\n\nBest regards,\n\n{senderName}"
+  }
+}

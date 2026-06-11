@@ -1,0 +1,15 @@
+FROM: "Shashank" <outreach@shashank.it.com>
+TO: "James O'Connor" <james.oconnor@tryshashank.com>
+SUBJECT: Quick question regarding Tryshashank's outreach workflow
+
+Hi James,
+
+I was looking at Tryshashank's expansion and noticed you head up VP of Enterprise Sales there.
+
+We've been helping companies similar to Tryshashank streamline their customer acquisition. Given your focus, I wanted to check: does your team currently automate the hand-off between lookalike company mapping and personalized email dispatch?
+
+If this is something you are exploring, would you have 10 minutes next Tuesday at 2 PM for a brief call?
+
+Best regards,
+
+Shashank
